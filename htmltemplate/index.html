@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>ASCII Art WEB</title>
+	<link href="./static/stylesheet.css" rel="stylesheet"/>
+</head>
+<body>
+	<div class="navbar">
+		<a href="xxxx"><img src="./static/asset/ascii.ico"  alt="logo" class="logo"></a>
+		<a href="Menu">Accueil</a>
+		<a href="Formation">Formation</a>
+		<a href="aide">Aide</a>
+	</div>
+	<div class="section1">
+		
+	</div>
+	<div class="back">
+		<h1>ASCII Art Generator</h1>
+		
+		
+		<form action="/ascii-art" method="POST">
+			<textarea name="text" rows="5" cols="40" placeholder="Entrez votre texte ici" required></textarea>
+			<br> <br>
+			<select name="banner" class="cursor">.html
+				<option value="standard">Standard</option>
+				<option value="thinkertoy">Thinkertoy</option>
+				<option value="shadow">Shadow</option>
+			</select>
+			<br> <br>
+			<input type="submit" value="Générer ASCII Art"> 
+		</form>
+		{{if .Result}}
+		<h2>Résultat:</h2>
+		<div class="pre">
+			<pre>{{.Result}}</pre>
+			<footer>
+				<p>&copy; 2023 Groupe Joker | zone01 Dakar</p>
+			</footer>
+		</div>
+		{{end}}
+		
+		
+	</div>
+	<footer>
+		<p>&copy; 2023 Groupe Joker | zone01 Dakar</p>
+	</footer>
+		
+	</body>
+	</html>
+
