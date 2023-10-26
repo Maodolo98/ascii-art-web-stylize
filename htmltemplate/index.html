@@ -4,24 +4,25 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>ASCII Art WEB</title>
-	<link href="./static/stylesheet.css" rel="stylesheet"/>
+	<link href="/static/stylesheet.css" rel="stylesheet"/>
 </head>
 <body>
 	<div class="navbar">
-		<a href="xxxx"><img src="./static/asset/ascii.ico"  alt="logo" class="logo"></a>
-		<a href="Menu">Accueil</a>
-		<a href="Formation">Formation</a>
+		<img src="./static/asset/ascii.png"  alt="logo" class="logo">
+		<a href="#">Accueil</a>
+		<a href="#">Formation</a>
 		<a href="aide">Aide</a>
 	</div>
-	<div class="section1">
-		
-	</div>
+	
 	<div class="back">
+		<section class="infos">
+			Hey 🙂 ! tu recherchais un site pour 🦸‍♂️: bah bienvenue 🎮 jouons avec les caractères
+		</section>
 		<h1>ASCII Art Generator</h1>
 		
 		
 		<form action="/ascii-art" method="POST">
-			<textarea name="text" rows="5" cols="40" placeholder="Entrez votre texte ici" required></textarea>
+			<textarea name="text" rows="5" cols="40" placeholder="Entrez votre texte ici"></textarea>
 			<br> <br>
 			<select name="banner" class="cursor">.html
 				<option value="standard">Standard</option>
@@ -35,16 +36,14 @@
 		<h2>Résultat:</h2>
 		<div class="pre">
 			<pre>{{.Result}}</pre>
-			<footer>
-				<p>&copy; 2023 Groupe Joker | zone01 Dakar</p>
-			</footer>
+			
 		</div>
 		{{end}}
 		
 		
 	</div>
-	<footer>
-		<p>&copy; 2023 Groupe Joker | zone01 Dakar</p>
+	<footer class="fin">
+		<p>&copy;2023 | tout droit est réservé</p>
 	</footer>
 		
 	</body>
